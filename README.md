@@ -1,5 +1,7 @@
 # React + TypeScript + Vite
 
+This was a challenge to replicate a web page using react + vite and CSS. Get the inspo in inspo/challenge.jpeg
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
